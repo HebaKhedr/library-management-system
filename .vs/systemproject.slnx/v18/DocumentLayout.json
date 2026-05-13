@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "D:\\Source_d\\repos\\systemproject\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|d:\\source_d\\repos\\systemproject\\systemproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|solutionrelative:systemproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|D:\\Source_d\\repos\\systemproject\\systemproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|solutionrelative:systemproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|d:\\source_d\\repos\\systemproject\\systemproject\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|D:\\Source_d\\repos\\systemproject\\systemproject\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|solutionrelative:systemproject\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -15,16 +19,12 @@
       "RelativeMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|solutionrelative:systemproject\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|d:\\source_d\\repos\\systemproject\\systemproject\\archiveadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|D:\\Source_d\\repos\\systemproject\\systemproject\\archiveadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|solutionrelative:systemproject\\archiveadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|d:\\source_d\\repos\\systemproject\\systemproject\\archiveadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|D:\\Source_d\\repos\\systemproject\\systemproject\\archiveadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|solutionrelative:systemproject\\archiveadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|D:\\Source_d\\repos\\systemproject\\systemproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|solutionrelative:systemproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E3F23E69-CD22-4C30-A592-1FCD3D058E30}|systemproject\\systemproject.csproj|D:\\Source_d\\repos\\systemproject\\systemproject\\archivedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,11 +58,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "admindashboard.cs [Design]",
               "DocumentMoniker": "D:\\Source_d\\repos\\systemproject\\systemproject\\admindashboard.cs",
               "RelativeDocumentMoniker": "systemproject\\admindashboard.cs",
@@ -74,7 +74,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Archiveadmindashboard.cs [Design]",
               "DocumentMoniker": "D:\\Source_d\\repos\\systemproject\\systemproject\\Archiveadmindashboard.cs",
               "RelativeDocumentMoniker": "systemproject\\Archiveadmindashboard.cs",
@@ -86,7 +86,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Studentdashboard.cs [Design]",
               "DocumentMoniker": "D:\\Source_d\\repos\\systemproject\\systemproject\\Studentdashboard.cs",
               "RelativeDocumentMoniker": "systemproject\\Studentdashboard.cs",
@@ -98,7 +98,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Studentdashboard.cs",
               "DocumentMoniker": "D:\\Source_d\\repos\\systemproject\\systemproject\\Studentdashboard.cs",
               "RelativeDocumentMoniker": "systemproject\\Studentdashboard.cs",
@@ -111,7 +111,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "admindashboard.cs",
+              "DocumentMoniker": "D:\\Source_d\\repos\\systemproject\\systemproject\\admindashboard.cs",
+              "RelativeDocumentMoniker": "systemproject\\admindashboard.cs",
+              "ToolTip": "D:\\Source_d\\repos\\systemproject\\systemproject\\admindashboard.cs",
+              "RelativeToolTip": "systemproject\\admindashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:31:14.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Archiveadmindashboard.cs",
               "DocumentMoniker": "D:\\Source_d\\repos\\systemproject\\systemproject\\Archiveadmindashboard.cs",
               "RelativeDocumentMoniker": "systemproject\\Archiveadmindashboard.cs",
@@ -120,19 +133,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-05T20:56:42.564Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "admindashboard.cs",
-              "DocumentMoniker": "D:\\Source_d\\repos\\systemproject\\systemproject\\admindashboard.cs",
-              "RelativeDocumentMoniker": "systemproject\\admindashboard.cs",
-              "ToolTip": "D:\\Source_d\\repos\\systemproject\\systemproject\\admindashboard.cs",
-              "RelativeToolTip": "systemproject\\admindashboard.cs",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAkwG4AAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T18:31:14.572Z",
               "EditorCaption": ""
             },
             {
